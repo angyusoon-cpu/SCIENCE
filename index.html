@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>친선매치 퀴즈</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <h1>온라인 친선퀴즈</h1>
+
+    <div id="lobby">
+      <input id="nickname" placeholder="닉네임 입력" />
+      <button id="createRoom">방 생성</button>
+      <input id="joinCode" placeholder="방 코드 입력" />
+      <button id="joinRoom">방 참가</button>
+    </div>
+
+    <div id="room" class="hidden">
+      <div>
+        <span>방 코드: <span id="roomCode"></span></span>
+        <button id="leaveRoom">나가기</button>
+      </div>
+
+      <div id="quizArea">
+        <h2 id="questionText"></h2>
+        <div id="choices"></div>
+        <p id="feedback"></p>
+        <button id="nextQuestion" class="hidden">다음 문제</button>
+      </div>
+
+      <div id="scoreBoard">
+        <h3>플레이어 점수</h3>
+        <ul id="playerList"></ul>
+      </div>
+
+      <div id="chatArea">
+        <h3>채팅</h3>
+        <div id="chatBox"></div>
+        <input id="chatInput" placeholder="메시지 입력" />
+        <button id="sendChat">전송</button>
+      </div>
+    </div>
+  </div>
+  
+  <script src="script.js"></script>
+</body>
+</html>

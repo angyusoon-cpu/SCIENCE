@@ -1,0 +1,35 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f4f8;
+  margin: 0;
+  padding: 20px;
+}
+
+.hidden { display: none; }
+
+#app { max-width: 600px; margin: 0 auto; }
+
+input, button {
+  padding: 8px;
+  margin: 5px 0;
+}
+
+button {
+  cursor: pointer;
+}
+
+#quizArea { margin-top: 20px; }
+
+#choices button {
+  display: block;
+  width: 100%;
+  margin-bottom: 5px;
+}
+
+#scoreBoard, #chatArea {
+  margin-top: 20px;
+  border: 1px solid #ccc;
+  padding: 10px;
+  background: #fff;
+}
+#chatBox { height: 100px; overflow-y: auto; background: #eef; padding: 5px; margin-bottom: 5px; }
